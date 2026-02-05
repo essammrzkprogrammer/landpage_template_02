@@ -1,0 +1,51 @@
+🟣 Automation / General Scripts (افتراضي – بنفسجي)
+--primary-color: #4f46e5;
+--secondary-color: #6366f1;
+
+🟢 AI / Machine Learning (أخضر ذكي)
+--primary-color: #16a34a;
+--secondary-color: #22c55e;
+
+🟠 Web Scraping / Crawlers (برتقالي نشيط)
+--primary-color: #ea580c;
+--secondary-color: #f97316;
+
+🟡 Trading / Crypto / Finance (ذهبي)
+--primary-color: #ca8a04;
+--secondary-color: #facc15;
+
+🔵 Security / DevOps / Infrastructure (أزرق داكن)
+--primary-color: #1e3a8a;
+--secondary-color: #2563eb;
+
+🔴 Red Team / Hacking Tools (أحمر قوي)
+--primary-color: #b91c1c;
+--secondary-color: #ef4444;
+
+⚫ Black Hat / CLI Tools (أسود احترافي)
+--primary-color: #111827;
+--secondary-color: #374151;
+
+🟣 Data Science / Analytics (بنفسجي وردي)
+--primary-color: #7c3aed;
+--secondary-color: #c084fc;
+
+🟤 File Management / Backup (بني هادئ)
+--primary-color: #92400e;
+--secondary-color: #d97706;
+
+🔷 SaaS / API / Backend Services (أزرق سماوي)
+--primary-color: #0284c7;
+--secondary-color: #38bdf8;
+
+🟢 Green Energy / Eco Scripts
+--primary-color: #15803d;
+--secondary-color: #4ade80;
+
+🌸 Soft / Beginner Scripts (وردي ناعم)
+--primary-color: #db2777;
+--secondary-color: #f472b6;
+
+⚙️ Terminal / Developer Style (رمادي تقني)
+--primary-color: #334155;
+--secondary-color: #64748b;

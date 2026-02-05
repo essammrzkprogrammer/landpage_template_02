@@ -1,0 +1,8 @@
+project/
+├── index.html
+├── style.css
+└── images/
+    ├── main.png
+    ├── feature-1.png
+    ├── feature-2.png
+    └── feature-3.png
